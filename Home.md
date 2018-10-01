@@ -1,4 +1,4 @@
 Welcome to the NAU-CS.github.io wiki!
 
-For discussion:
-- http://naumathstat.github.io/seminars/
+Group meetings:
+- [24 Aug 2018](24 Aug 2018)
