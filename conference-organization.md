@@ -10,5 +10,6 @@ Possible conferences we could help organize at NAU.
 - [SIG CAS](https://www.sigcas.org/) - computers and society
 - [Anita Borg](https://anitab.org/) Symposium women in computing
 - [SAC](https://www.sigapp.org/sac/sac2019/)
+- [ICSME/SCAM](http://conferences.computer.org/icsm/)
 
 - I (agroce) have thought about propose ISSTA here, the scale is about right, but I haven't yet gotten around to finding out the actual procedure for proposing a future ISSTA...
