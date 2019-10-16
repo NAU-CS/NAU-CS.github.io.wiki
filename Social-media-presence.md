@@ -38,4 +38,5 @@
 
 * Web page: https://tdhock.github.io/
 * Lab: http://ml.nau.edu/
-* https://github.com/tdhock/
+* GitHub: https://github.com/tdhock/
+* Old web page: http://members.cbio.mines-paristech.fr/~thocking/
