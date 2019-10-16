@@ -1,36 +1,41 @@
 ## Frédéric Loulergue
 
-http://frederic.loulergue.eu/
-https://sserl.github.io/
+* http://frederic.loulergue.eu/
+* https://sserl.github.io/
 
 ## Igor Steinmacher
 
-- web page: http://www.igor.pro.br
-- github: @igorsteinmacher
-- twitter: @igorsteinmacher
-- LinkedIn: https://www.linkedin.com/in/igorsteinmacher/
+* web page: http://www.igor.pro.br
+* github: @igorsteinmacher
+* twitter: @igorsteinmacher
+* LinkedIn: https://www.linkedin.com/in/igorsteinmacher/
 
 ## Marco Gerosa
 
-http://www.marcoagerosa.com
-https://github.com/marcogerosa
-https://www.facebook.com/marco.a.gerosa
-https://twitter.com/gerosa_marco
-https://scholar.google.com.br/citations?user=kjtuhEQAAAAJ&hl=en&oi=sra
-http://br.linkedin.com/pub/marco-aur%C3%A9lio-gerosa/1a/462/322
-http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/g/Gerosa:Marco_Aur=eacute=lio.html
-https://www.researchgate.net/profile/Marco_Aurelio_Gerosa
+* http://www.marcoagerosa.com
+* https://github.com/marcogerosa
+* https://www.facebook.com/marco.a.gerosa
+* https://twitter.com/gerosa_marco
+* https://scholar.google.com.br/citations?user=kjtuhEQAAAAJ&hl=en&oi=sra
+* http://br.linkedin.com/pub/marco-aur%C3%A9lio-gerosa/1a/462/322
+* http://www.informatik.uni-trier.de/~ley/db/indices/a-tree/g/Gerosa:Marco_Aur=eacute=lio.html
+* https://www.researchgate.net/profile/Marco_Aurelio_Gerosa
 
 ## Alex Groce
 
-https://agroce.github.io
+* https://agroce.github.io
 
 ## Mike Gowanlock
 
-http://jan.ucc.nau.edu/mg2745/
+* http://jan.ucc.nau.edu/mg2745/
 
 ## Morgan Vigil-Hayes
 
-Website: http://www.canis-lab.com
-Github: http://github.com/CANIS-NAU
+* Website: http://www.canis-lab.com
+* Github: http://github.com/CANIS-NAU
 
+## Toby Dylan Hocking
+
+* Web page: https://tdhock.github.io/
+* Lab: http://ml.nau.edu/
+* https://github.com/tdhock/
