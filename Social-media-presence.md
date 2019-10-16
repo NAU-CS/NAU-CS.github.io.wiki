@@ -24,6 +24,12 @@
 ## Alex Groce
 
 * https://agroce.github.io
+* https://github.com/agroce
+* https://scholar.google.com/citations?user=ewrrvq8AAAAJ&hl=en
+* https://www.linkedin.com/in/alex-groce-742a528/
+* https://dblp.uni-trier.de/pers/hd/g/Groce:Alex
+* https://www.researchgate.net/profile/Alex_Groce
+* https://www.semanticscholar.org/author/Alex-Groce/1753974
 
 ## Mike Gowanlock
 
