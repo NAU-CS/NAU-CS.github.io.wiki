@@ -40,3 +40,7 @@
 * Lab: http://ml.nau.edu/
 * GitHub: https://github.com/tdhock/
 * Old web page: http://members.cbio.mines-paristech.fr/~thocking/
+* Google scholar: https://scholar.google.com/citations?authorid=c83d8tgAAAAJ&user=c83d8tgAAAAJ
+* arXiv: https://arxiv.org/search/?searchtype=author&query=Hocking%2C+T+D
+* ORCID: https://orcid.org/0000-0002-3146-0865
+* LinkedIn: https://www.linkedin.com/in/toby-dylan-hocking-562a5392
