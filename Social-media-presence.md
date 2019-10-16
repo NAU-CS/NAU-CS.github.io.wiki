@@ -1,4 +1,7 @@
+## Frédéric Loulergue
 
+http://frederic.loulergue.eu/
+https://sserl.github.io/
 
 ## Igor Steinmacher
 
