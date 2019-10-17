@@ -6,9 +6,11 @@
 ## Igor Steinmacher
 
 * web page: http://www.igor.pro.br
-* github: @igorsteinmacher
-* twitter: @igorsteinmacher
+* GitHub: https://www.github.com/igorsteinmacher
+* Twitter: https://www.twitter.com/igorsteinmacher
 * LinkedIn: https://www.linkedin.com/in/igorsteinmacher/
+* Google scholar: https://scholar.google.com/citations?user=I8o8rfoAAAAJ
+* DBLP: https://dblp.uni-trier.de/pers/hd/s/Steinmacher:Igor
 
 ## Marco Gerosa
 
