@@ -5,7 +5,7 @@
 
 ## Igor Steinmacher
 
-* web page: http://www.igor.pro.br
+* Webpage: http://www.igor.pro.br
 * GitHub: https://www.github.com/igorsteinmacher
 * Twitter: https://www.twitter.com/igorsteinmacher
 * LinkedIn: https://www.linkedin.com/in/igorsteinmacher/
